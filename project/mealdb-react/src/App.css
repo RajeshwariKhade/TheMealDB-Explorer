@@ -1,0 +1,89 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+}
+
+.header-link {
+  text-decoration: none;
+  color: #ff5722;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #ff5722;
+  color: white;
+}
+
+button:hover {
+  background-color: #e64a19;
+}
+
+.search-bar input {
+  padding: 8px;
+  width: 200px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.category-list button {
+  background-color: #03a9f4;
+  color: white;
+}
+
+.category-list button:hover {
+  background-color: #0288d1;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.meal-card {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  cursor: pointer;
+  text-align: center;
+}
+
+.meal-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.meal-detail-img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .meal-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  }
+
+  .search-bar input {
+    width: 120px;
+  }
+}
